@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="overlay">
+<div class="card">
+
+<h1>Bookings</h1>
+
+{% for b in bookings %}
+<p>{{ b['name'] }} | {{ b['tour'] }} | {{ b['date'] }}</p>
+{% endfor %}
+
+<a href="/">Home</a>
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="overlay">
+<div class="card">
+
+<h1>Book Tour</h1>
+
+<form method="POST" action="/book">
+<input name="name" placeholder="Name">
+<input name="email" placeholder="Email">
+<select name="tour">
+<option>Cape Town City Tour</option>
+<option>Table Mountain</option>
+<option>Wine Lands</option>
+</select>
+<input type="date" name="date">
+<button type="submit">Confirm</button>
+</form>
+
+<a href="/">Back</a>
+
+</div>
+</div>
+
+</body>
+</html>

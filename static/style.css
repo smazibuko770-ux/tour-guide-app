@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial;
+    background: url("/static/poster.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* overlay */
+.overlay {
+    background: rgba(0, 0, 0, 0.4);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* card */
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    color: white;
+    text-align: center;
+}
+
+/* buttons */
+a,
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    background: #2c6e63;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+a:hover,
+button:hover {
+    background: #1f4f47;
+}
+
+/* inputs */
+input,
+select {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}

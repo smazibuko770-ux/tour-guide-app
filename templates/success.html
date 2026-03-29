@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="overlay">
+<div class="card">
+
+<h1>Booking Confirmed</h1>
+
+<p>{{ name }} booked {{ tour }} on {{ date }}</p>
+
+<p>Click below to send your booking via WhatsApp</p>
+
+<a href="https://wa.me/0748176219?text=Hello, my name is {{ name }}. I want to confirm my booking for {{ tour }} on {{ date }}" target="_blank">
+Send via WhatsApp
+</a>
+
+<br><br>
+<a href="/">Back Home</a>
+
+</div>
+</div>
+
+</body>
+</html>
